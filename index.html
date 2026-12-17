@@ -16,37 +16,36 @@
 <canvas id="fx"></canvas>
 
 <main class="lock">
-  <svg class="holly" viewBox="0 0 64 60" aria-hidden="true">
-    <path d="M6 8Q24 2 44 10" stroke="#3d9a63" stroke-width="2" fill="none"/>
-    <path d="M10 8Q18-2 28 3Q22 12 10 8Z" fill="#2f9e5b"/><path d="M26 7Q35-1 45 6Q38 14 26 7Z" fill="#27824d"/>
-    <circle cx="24" cy="10" r="3" fill="#e0314b"/><circle cx="30" cy="11" r="2.6" fill="#e0314b"/>
-    <path d="M14 11V30M34 13V24" stroke="#c9d6d2" stroke-width=".8"/>
-    <circle cx="14" cy="36" r="6" fill="#d8344a"/><circle cx="34" cy="29" r="5" fill="#f2b84b"/>
-    <circle cx="12.5" cy="34" r="1.6" fill="#fff" opacity=".6"/>
+  <svg class="lholly" viewBox="0 0 60 30" aria-hidden="true">
+    <path d="M30 20Q16 4 4 14Q14 26 30 20Z" fill="#2f9e5b"/><path d="M30 20Q44 4 56 14Q46 26 30 20Z" fill="#27824d"/>
+    <circle cx="27" cy="19" r="4" fill="#e0314b"/><circle cx="34" cy="18" r="4" fill="#d8344a"/><circle cx="30.5" cy="14" r="3.5" fill="#e8465a"/>
+    <circle cx="26" cy="17.5" r="1.1" fill="#fff" opacity=".6"/>
   </svg>
-  <span class="snow-ic">❄</span><span class="star-ic">★</span>
-  <h1>Nhập pass nha</h1>
-  <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
-  <div class="keys" id="keys">
-    <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
-    <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
-    <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
-    <div class="santa-key" aria-hidden="true">
-      <svg viewBox="0 0 56 52">
-        <path d="M9 52Q9 34 28 34Q47 34 47 52Z" fill="#d8344a"/>
-        <rect x="11" y="44" width="34" height="4" fill="#2b2b33"/><rect x="24" y="43" width="8" height="6" rx="1" fill="#f3d27a"/>
-        <circle cx="28" cy="24" r="9" fill="#f6c9a5"/>
-        <path d="M18.5 25Q18.5 41 28 41Q37.5 41 37.5 25Q33 32 28 32Q23 32 18.5 25Z" fill="#fff"/>
-        <circle cx="25" cy="28" r="3" fill="#fff"/><circle cx="31" cy="28" r="3" fill="#fff"/>
-        <circle cx="25.5" cy="22.5" r="1" fill="#2b2b33"/><circle cx="30.5" cy="22.5" r="1" fill="#2b2b33"/>
-        <circle cx="28" cy="25.5" r="1.9" fill="#f08a8a"/>
-        <path d="M19.5 17Q22 3 38 6Q34 11 36.5 17Z" fill="#d8344a"/>
-        <rect x="17.5" y="15" width="21" height="5" rx="2.5" fill="#fff"/>
-        <g class="pom"><circle cx="39.5" cy="6.5" r="3.6" fill="#fff"/></g>
-      </svg>
+  <div class="lock-photo"><img src="anh20.png" alt=""></div>
+  <div class="lock-side">
+    <h1>Nhập pass nha</h1>
+    <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+    <div class="keys" id="keys">
+      <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+      <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+      <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+      <div class="santa-key" aria-hidden="true">
+        <svg viewBox="0 0 56 52">
+          <path d="M9 52Q9 34 28 34Q47 34 47 52Z" fill="#d8344a"/>
+          <rect x="11" y="44" width="34" height="4" fill="#2b2b33"/><rect x="24" y="43" width="8" height="6" rx="1" fill="#f3d27a"/>
+          <circle cx="28" cy="24" r="9" fill="#f6c9a5"/>
+          <path d="M18.5 25Q18.5 41 28 41Q37.5 41 37.5 25Q33 32 28 32Q23 32 18.5 25Z" fill="#fff"/>
+          <circle cx="25" cy="28" r="3" fill="#fff"/><circle cx="31" cy="28" r="3" fill="#fff"/>
+          <circle cx="25.5" cy="22.5" r="1" fill="#2b2b33"/><circle cx="30.5" cy="22.5" r="1" fill="#2b2b33"/>
+          <circle cx="28" cy="25.5" r="1.9" fill="#f08a8a"/>
+          <path d="M19.5 17Q22 3 38 6Q34 11 36.5 17Z" fill="#d8344a"/>
+          <rect x="17.5" y="15" width="21" height="5" rx="2.5" fill="#fff"/>
+          <g class="pom"><circle cx="39.5" cy="6.5" r="3.6" fill="#fff"/></g>
+        </svg>
+      </div>
+      <button class="zero" data-k="0">0</button>
+      <button class="del" data-k="x" aria-label="Xóa">✕</button>
     </div>
-    <button class="zero" data-k="0">0</button>
-    <button class="del" data-k="x" aria-label="Xóa">✖</button>
   </div>
 </main>
 
